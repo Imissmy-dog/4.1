@@ -29,3 +29,9 @@
 - Czy reset powinien zerować licznik cykli?
 - Czy cykl jest ukończony po pracy, czy dopiero po przerwie?
 - Czy po zakończeniu przerwy kolejna faza pracy powinna rozpoczynać się automatycznie?
+
+## Dopisane po porównaniu z siedmioma zasadami
+
+Udało mi się odtworzyć 5 z 7 zasad: długości pracy i przerwy, możliwość ich zmiany, przyciski start/pauza i reset, wyświetlanie czasu oraz licznika, a także automatyczne rozpoczęcie przerwy. Nie odtworzyłam wymagań dotyczących polskiego interfejsu i angielskich nazw w kodzie ani ograniczeń implementacyjnych: braku dodatkowych bibliotek i trzymania logiki w `MainWindow.axaml.cs`.
+
+Żadna z siedmiu zasad nie mówiła, co reset robi z licznikiem naciśnięty w środku przerwy. Obecnie reset zatrzymuje minutnik, wraca do fazy pracy i ustawia jej czas, ale nie zeruje licznika. To decyzja modelu zapisana w `OnResetClick`, a nie decyzja podana w wymaganiach.
